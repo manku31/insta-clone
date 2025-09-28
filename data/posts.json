@@ -1,0 +1,67 @@
+[
+  {
+    "id": "post1",
+    "type": "post",
+    "user": {
+      "id": "user1",
+      "username": "alex_photos",
+      "avatar": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100&h=100"
+    },
+    "image": "https://images.pexels.com/photos/1761279/pexels-photo-1761279.jpeg?auto=compress&cs=tinysrgb&w=400&h=400",
+    "caption": "Beautiful sunset at the beach 🌅",
+    "likes": 234,
+    "timestamp": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "short1",
+    "type": "short",
+    "user": {
+      "id": "user2",
+      "username": "sarah_travels",
+      "avatar": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100&h=100"
+    },
+    "video": "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=400&h=600",
+    "caption": "Quick travel tip! ✈️",
+    "likes": 89,
+    "timestamp": "2024-01-15T09:15:00Z"
+  },
+  {
+    "id": "post2",
+    "type": "post",
+    "user": {
+      "id": "user3",
+      "username": "mike_food",
+      "avatar": "https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=100&h=100"
+    },
+    "image": "https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=400&h=400",
+    "caption": "Homemade pasta night! 🍝",
+    "likes": 156,
+    "timestamp": "2024-01-15T08:45:00Z"
+  },
+  {
+    "id": "short2",
+    "type": "short",
+    "user": {
+      "id": "user4",
+      "username": "lisa_nature",
+      "avatar": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100&h=100"
+    },
+    "video": "https://images.pexels.com/photos/814499/pexels-photo-814499.jpeg?auto=compress&cs=tinysrgb&w=400&h=600",
+    "caption": "Morning hike vibes 🥾",
+    "likes": 203,
+    "timestamp": "2024-01-15T07:20:00Z"
+  },
+  {
+    "id": "post3",
+    "type": "post",
+    "user": {
+      "id": "user5",
+      "username": "john_fitness",
+      "avatar": "https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=100&h=100"
+    },
+    "image": "https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg?auto=compress&cs=tinysrgb&w=400&h=400",
+    "caption": "Post-workout feeling 💪",
+    "likes": 178,
+    "timestamp": "2024-01-15T06:30:00Z"
+  }
+]
